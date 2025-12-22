@@ -13,7 +13,7 @@
         $path='image/'.$image;
         move_uploaded_file($tmp_name,$path);
         $insert="INSERT INTO tbl_product (product_name,qty,price,total,image) 
-                VALUES ('$pro_name','$qty','$price','$total','$image')";
+                VALUES ('$pro_name','$qty','$price','$total','$path')";
         $execute=mysqli_query($conn,$insert);
         if($execute){
             header('location: table.php');

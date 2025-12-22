@@ -114,8 +114,9 @@
             $('#save').show()
             $('#exampleModalLabel').text('Add Product')
             $('#form').attr('action','insert.php')
+            $('#form')[0].reset()
         })
-        $('#edit').click(function(){
+        $(document).on('click','#edit',function(){
             $('#update').show()
             $('#save').hide()
             $('#exampleModalLabel').text('Edit Product')
